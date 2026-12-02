@@ -105,14 +105,13 @@ stand-in domain.
 * **Output:** Integer exit code (0 on success, mapped error codes otherwise).
 * **Location:** src/pyproj_dep_analyze/cli.py
 
-### cli._record_traceback_choice / cli._announce_traceback_choice / cli._traceback_option_requested
+### cli._record_traceback_choice / cli._announce_traceback_choice
 
 * **Purpose:** Persist the selected traceback mode in both the Click context and
-  ``lib_cli_exit_tools`` while exposing a predicate that tells whether the user
-  explicitly provided the option.
+  ``lib_cli_exit_tools``. The mode is the ``--traceback/--no-traceback`` flag as
+  click parsed it, so the last of the two wins.
 * **Input:** Click context plus the boolean flag derived from CLI options.
-* **Output:** None (mutates context and ``lib_cli_exit_tools.config``) and a
-  boolean value from ``_traceback_option_requested``.
+* **Output:** None (mutates context and ``lib_cli_exit_tools.config``).
 * **Location:** src/pyproj_dep_analyze/cli.py
 
 ### cli._invoke_cli / cli._current_traceback_mode / cli._traceback_limit / cli._print_exception / cli._run_cli_via_exit_tools / cli._show_help
@@ -201,7 +200,8 @@ stand-in domain.
 
 **Edge Cases:**
 
-* Running without subcommand delegates to ``noop_main`` (no output).
+* Running without a subcommand prints the help and exits 0, with or without
+  ``--traceback``/``--no-traceback``.
 * Repeated invocations respect previous traceback preference thanks to
   restoration helpers.
 

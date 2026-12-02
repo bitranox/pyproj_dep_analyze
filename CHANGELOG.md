@@ -6,6 +6,13 @@ the [Keep a Changelog](https://keepachangelog.com/) format.
 
 ## [Unreleased]
 
+### Fixed
+
+- `pyproj-dep-analyze --traceback` and `pyproj-dep-analyze --no-traceback` without a subcommand
+  print the help and exit `0`, like a bare `pyproj-dep-analyze`. They used to run an empty
+  placeholder that printed nothing. The unused `cli.cli_main` helper is removed;
+  `behaviors.noop_main` stays.
+
 ## [4.0.11] - 2026-11-18
 
 ### Changed
