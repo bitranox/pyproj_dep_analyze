@@ -12,9 +12,9 @@ dependencies = [
     "click>=8.5.1",
     "lib_cli_exit_tools>=2.5.0",
     "lib_log_rich>=8.2.2",
-    "lib_layered_config>=9.0.2",
+    "lib_layered_config>=9.0.3",
     "httpx2>=2.14.0",
-    "pydantic>=2.14.3",
+    "pydantic>=2.14.4",
     "rtoml>=0.14.0",
 ]
 license = { text = "MIT" }
@@ -54,7 +54,7 @@ dev = [
   "pytest>=9.2.0",
   "pytest-cov>=7.1.0",
   "pytest-xdist>=3.8.0",
-  "ruff>=0.17.5",
+  "ruff>=0.17.6",
   "pyright[nodejs]>=1.1.414",
   "bandit>=1.9.4",
   "build>=1.6.1",
@@ -71,7 +71,7 @@ dev = [
   "textual>=8.2.8",
   "import-linter>=2.15",
   # Transitive CVE pins
-  "certifi>=2026.10.23", # PYSEC-2026-4320
+  "certifi>=2026.11.20", # PYSEC-2026-4320
 ]
 
 [project.scripts]
