@@ -6,6 +6,8 @@ the [Keep a Changelog](https://keepachangelog.com/) format.
 
 ## [Unreleased]
 
+## [4.0.12] - 2026-12-02
+
 ### Fixed
 
 - `pyproj-dep-analyze --traceback` and `pyproj-dep-analyze --no-traceback` without a subcommand

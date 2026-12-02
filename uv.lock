@@ -2027,7 +2027,7 @@ wheels = [
 
 [[package]]
 name = "pyproj-dep-analyze"
-version = "4.0.11"
+version = "4.0.12"
 source = { editable = "." }
 dependencies = [
     { name = "click" },
